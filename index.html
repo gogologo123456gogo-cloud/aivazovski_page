@@ -10,11 +10,182 @@
         rel="stylesheet">
     <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
     <link rel="stylesheet" href="index.css">
-    <title>Ivazovski</title>
+    <title>Aivazovski</title>
 </head>
 
 <body>
+    <header class="header" aria-label="header">
+        <div class="container">
+            <nav class="nav" aria-label="header navigation">
+                <ul class="nav-list" aria-label="header navigation list">
+                    <li>
+                        <a href="#home-id" class="nav-link" aria-label="link to home">Номе</a>
+                    </li>
+                    <li>
+                        <a href="#about-id" class="nav-link" aria-label="link to about">About</a>
+                    </li>
+                    <li>
+                        <a href="#history-id" class="nav-link" aria-label="link to history">History</a>
+                    </li>
+                    <li>
+                        <a href="#portfolio-id" class="nav-link" aria-label="link to portfolio">Portfolio</a>
+                    </li>
+                    <li>
+                        <a href="#contacts-id" class="nav-link" aria-label="link to contacts">Contacts</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
+    <div class="mobile-navigation" >
+        <label for="toggler-id">
+            <svg class="mobile-navigation-burger" aria-label="menu open close">
+                <use href="assets/sprites.svg#burger-icon">
+
+                </use>
+            </svg>
+        </label>
+
+        <input type="checkbox" id="toggler-id" class="mobile-navigation-toggler">
+
+        <nav class="mobile-navigation-menu" aria-label="mob header navigation">
+            <ul class="mobile-navigation-list" aria-label="mob header navigation list">
+                <li>
+                    <a href="#home-id" class="mobile-navigation-link" aria-label="link to home">Номе</a>
+                </li>
+                <li>
+                    <a href="#about-id" class="mobile-navigation-link" aria-label="link to about">About</a>
+                </li>
+                <li>
+                    <a href="#history-id" class="mobile-navigation-link" aria-label="link to history">History</a>
+                </li>
+                <li>
+                    <a href="#portfolio-id" class="mobile-navigation-link" aria-label="link to portfolio">Portfolio</a>
+                </li>
+                <li>
+                    <a href="#contacts-id" class="mobile-navigation-link" aria-label="link to contacts">Contacts</a>
+                </li>
+            </ul>
+
+            <label for="toggler-id" class="mobile-navigation-close">
+                <svg class="mobile-navigation-cross" aria-label="cross icon">
+                    <use href="assets/sprites.svg#cross-icon">
+
+                    </use>
+                </svg>
+            </label>
+        </nav>
+    </div>
+
+    <main aria-label="main">
+        <section class="home" aria-label="home section" id="home-id">
+            <div class="container">
+                <h1 class="home-title" aria-label="home title">Ivan Konstantinovich Aivazovsky</h1>
+                <p class="home-description">Russian marine painter of Armenian origin,
+                    collector, philanthropist</p>
+                <img src="assets/webp/home.webp" alt="Ivan Konstantinovich Aivazovsky" class="home-img"
+                    aria-label="home image">
+            </div>
+        </section>
+
+        <section class="about" aria-label="about section" id="about-id">
+            <div class="container">
+                <h2 class="about-title" aria-label="about title">
+                    About
+                </h2>
+                <h3 class="about-subtitle-ru" aria-label="about subtitle ru">
+                    Ива́н Константи́нович Айвазо́вский – русский живописец-маринист армянского происхождения,
+                    коллекционер, меценат.
+                </h3>
+                <p class="about-description-ru">
+                    Будучи художником с мировой известностью, Иван Константинович Айвазовский предпочитал жить и
+                    работать на своей родине — в Крыму. Айвазовский наиболее известен своими морскими пейзажами, которые
+                    составляют больше половины его работ. Художник считается одним из величайших маринистов всех времён.
+                </p>
+
+                <hr class="divider" aria-label="divider">
+
+                <h3 class="about-subtitle-en" aria-label="about subtitle en">
+                    Ivan Konstantinovich Aivazovsky - Russian marine painter of Armenian origin, collector,
+                    philanthropist.
+                </h3>
+                <p class="about-description-en">
+                    Being a world famous artist, Ivan Konstantinovich Aivazovsky preferred to live and work in his
+                    homeland - in the Crimea. Aivazovsky is best known for his seascapes, which make up more than half
+                    of his work. The artist is considered one of the greatest marine painters of all time.
+                </p>
+            </div>
+        </section>
+        <section class="history-section" aria-label="history" id="history-id">
+            <div class="container">
+                <h2 class="history-title" aria-label="history title">
+                    History
+                </h2>
+                <img src="./assets/webp/history.webp" alt="history photo" class="history-img">
+                <p class="history-description">Дом в котором родился Айвазовский | The house where Aivazovsky was born
+                </p>
+            </div>
+        </section>
+        <section class="portfolio-section" aria-label="portfolio" id="portfolio-id">
+            <div class="container">
+                <h2 class="portfolio-title">Portfolio</h2>
+                <img src="./assets/webp/portfolio-1.webp" alt="Winter wagon train on the way" class="portfolio-picture">
+                <p class="portfolio-description">Зимний обоз в пути, 1857 г. | Winter wagon train on the way, 1857</p>
+                <img src="./assets/webp/Portfolio-2.webp" alt="Winter wagon train on the way" class="portfolio-picture">
+                <p class="portfolio-description" >Радуга, 1873 г. | Rainbow, 1873</p>
+                <img src="./assets/webp/Portfolio-3.webp" alt="Winter wagon train on the way" class="portfolio-picture">
+                <p class="portfolio-description" >Неаполитанский залив утром, 1893 г.
+                    | Gulf of Naples in the morning, 1893</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="contacts" aria-label="contacts section" id="contacts-id">
+        <div class="container">
+            <h2 class="contacts-title">Contacts</h2>
+            <div class="contacts-button">
+                <a href="http://ayvazovskiy.su" target='_blank' class="button-link">
+                        ayvazovskiy.su 
+                </a>
+            </div>
+
+            <address class="socials" aria-label="socials icons">
+                <a href="https://youtube.com" target="_blank" aria-label="youtube link">
+                    <svg class="social-icon" aria-label="youtube icon">
+                        <use href="assets/sprites.svg#youtube-icon">
+
+                        </use>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com" target="_blank" aria-label="linkedin link">
+                    <svg class="social-icon" aria-label="linkedin icon">
+                        <use href="assets/sprites.svg#linkedin-icon">
+
+                        </use>
+                    </svg>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="instagram link">
+                    <svg class="social-icon" aria-label="instagram icon">
+                        <use href="assets/sprites.svg#instagram-icon">
+
+                        </use>
+                    </svg>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="facebook link">
+                    <svg class="social-icon" aria-label="facebook icon">
+                        <use href="assets/sprites.svg#facebook-icon">
+
+                        </use>
+                    </svg>
+                </a>
+            </address>
+
+            <p class="contacts-info">
+                More works you can see in these social networks
+            </p>
+        </div>
+    </footer>
 </body>
 
 </html>
